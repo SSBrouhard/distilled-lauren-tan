@@ -138,3 +138,9 @@
 - **New compiler project (2026-11-16):** I started a new compiler project and posted about the thrill of it (no details given). https://x.com/poteto/status/2122466044715642995
 - **Grok Bot as teammate + assistant (2026-11-17):** quote-post encouraging people to give their bot more context through connectors and their most ambitious tasks. https://x.com/poteto/status/2122774297840398639
 - **Misc (2026-11-15 to 11-21):** asked for 1-year predictions while re-sharing an older post of mine that I said aged well; took my first Cybercab ride. https://x.com/poteto/status/2122067662373269960 https://x.com/poteto/status/2123090924406505846
+
+## /reframe, Gemini Neon & Grok Bot + Cursor (2026-11-22 to 11-28)
+- **/reframe (2026-11-23):** new pstack skill for when you know what you want but struggle to communicate it; pairs with /sharpen. https://x.com/poteto/status/2125029185379008573
+- **Gemini Neon (2026-11-24):** I said I'm now daily driving Gemini Neon in Cursor. https://x.com/poteto/status/2125340394938593344
+- **Grok Bot and Cursor (2026-11-25):** quote-post saying Cursor isn't going anywhere while the team works on Grok Bot; improvements coming to both. https://x.com/poteto/status/2125647237690843206
+- **Misc (2026-11-22 to 11-28):** codebase-gardening quote-post, "life before grok @bot" and "give grok bot a try!" quote-posts, a Grok Bot team holiday post, a Thanksgiving greeting, and a quick "woah earthquake". https://x.com/poteto/status/2124525336994177412 https://x.com/poteto/status/2125041148423229570 https://x.com/poteto/status/2126380197440344356 https://x.com/poteto/status/2125729358698741853 https://x.com/poteto/status/2126120091318366369
