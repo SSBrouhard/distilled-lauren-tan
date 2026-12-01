@@ -132,6 +132,12 @@ Each bullet is a paraphrase of my first-party public speech. Exact lines live in
 - **A lint rule beats a skill when you can get one (folds with ban-most-comments 2026-10-18 and constraints-as-good-engineering):** try /no-comments from pstack, "or better yet, ask your agent to turn it into a lint rule". https://x.com/poteto/status/2123898792487576021
 - **Shorter skills (folds with skill compression / pstack principles compress):** pstack v0.15.46 was "lots of pruning, skills are now much shorter". https://x.com/poteto/status/2123824683862855898
 
+## Delusional prompts, reframing & review bottlenecks (2026-11-29)
+- **Prompts should be ambitious to the point of feeling delusional (folds with be-more-ambitious 2026-10-09):** "your prompts should feel a little delusional" — e.g. "make this 100x faster", "delete half the codebase without breaking anything", "turn every bug we've ever fixed into a property test", "find all implicit invariants, formally prove them or find counterexamples". https://x.com/poteto/status/2126754224843473374
+- **You can only prompt what you can imagine (new):** the bottleneck is articulating what you want; that's why I made /reframe in pstack, "for when you know what you want but are struggling to communicate it". https://x.com/poteto/status/2125029185379008573
+- **Keep hunting the step where human review is still required, then automate it (folds with first/last-mile loop 2026-10-07 and risk-tiered review 2026-10-09):** "it really comes down to periodically resurfacing and thinking about the bottlenecks or limiting step in your coding workflow where human review is still required, and then putting in the work to let the agent (or code) drive it". https://x.com/poteto/status/2125657724126138682
+- **Use whatever model is good, even a surprising one (folds with best-model-for-the-task 2026-10-08):** "never thought i'd say this but i am now daily driving gemini neon in cursor / it's a good model". https://x.com/poteto/status/2125340394938593344
+
 ## Product culture
 - You can see a dysfunctional culture in the app chrome. A tab often means someone's OKR. People add features and rarely delete them, worse now that agents make tabs cheap. Users notice you ship your org chart. Fix the culture before the product. https://x.com/poteto/status/2106202416853262408
 - While we're building for other humans, humans should still make product decisions. https://x.com/poteto/status/2106818232787276178
