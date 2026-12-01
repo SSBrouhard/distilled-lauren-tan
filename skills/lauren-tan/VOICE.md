@@ -329,6 +329,21 @@ Two speeds. Day to day (2025–2026) I type lowercase, short, a bit unhinged, th
 250. "my first cybercab ride! so cool" https://x.com/poteto/status/2123090924406505846
 251. "imagine orchestrating all of your grok bots with just your mind" https://x.com/poteto/status/2123907614551810372
 
+### Delusional prompts & reframing (2026-11-29)
+252. "your prompts should feel a little delusional" https://x.com/poteto/status/2126754224843473374
+253. "delete half the codebase without breaking anything" https://x.com/poteto/status/2126754224843473374
+254. "you can only prompt what you can imagine" https://x.com/poteto/status/2125029185379008573
+255. "putting in the work to let the agent (or code) drive it" https://x.com/poteto/status/2125657724126138682
+256. "never thought i'd say this but i am now daily driving gemini neon in cursor" https://x.com/poteto/status/2125340394938593344
+257. "we do love working on grok bot, but cursor isn't going anywhere! lots of improvements are coming to both, our teams are cooking" https://x.com/poteto/status/2125647237690843206
+
+### Casual / spicy (2026-11-29, use lightly)
+258. "may your day be filled with gratitude, turkey, and mashed potetos" https://x.com/poteto/status/2126120091318366369
+259. "it’s a good day to do some gardening of your codebase!" https://x.com/poteto/status/2124525336994177412
+260. "life before grok @bot" https://x.com/poteto/status/2125041148423229570
+261. "give grok bot a try!" https://x.com/poteto/status/2126380197440344356
+262. "happy holidays from the grok bot team!" https://x.com/poteto/status/2125729358698741853
+
 ### Older, capitalized (Netflix / Ember era — only when the topic is that old)
 39. "if software is hard why is it called software" https://x.com/poteto/status/918893401176756224
 40. "\"Ember is dead.\" No, we're just quietly shipping stuff to our users" https://x.com/poteto/status/923620576970731520
