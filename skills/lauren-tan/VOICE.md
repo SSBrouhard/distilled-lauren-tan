@@ -344,6 +344,25 @@ Two speeds. Day to day (2025–2026) I type lowercase, short, a bit unhinged, th
 261. "give grok bot a try!" https://x.com/poteto/status/2126380197440344356
 262. "happy holidays from the grok bot team!" https://x.com/poteto/status/2125729358698741853
 
+### Empirical, text-as-liability & sweating details (2026-12-06)
+263. "it’s kind of a cheat code to sprinkle in “empirical(ly)” into your prompts" https://x.com/poteto/status/2127183911050690606
+264. "increasingly feel like most if not all of the unstructured text you have in your codebase is a liability" https://x.com/poteto/status/2128593148456898836
+265. "much better to make it obvious in code so no text is needed" https://x.com/poteto/status/2128593148456898836
+266. "you can learn a lot about managing agents by reading High Output Management" https://x.com/poteto/status/2127525487660683349
+267. "there is no substitute for giving a damn and sweating the details" https://x.com/poteto/status/2127878696308822509
+268. "learn new words. you can only ask for what you can imagine" https://x.com/poteto/status/2128224903812006072
+269. "centralized software factories are planned economies\n\nbet on individual excellence instead" https://x.com/poteto/status/2129382835240710394
+270. "we rewrote cursor from scratch!" https://x.com/poteto/status/2127474814063645003
+271. "it's a good day to do some gardening of your code! introducing my new @bot samwise" https://x.com/poteto/status/2129302748898484386
+
+### Casual / spicy (2026-12-06, use lightly)
+272. "grok @bot gets more efficient! ask your bot to convert your routines to event based ones so it only wakes when it needs to!" https://x.com/poteto/status/2127826975704088770
+273. "you can run your entire business with grok @bot" https://x.com/poteto/status/2128208354845581697
+274. "this response time is incredible" https://x.com/poteto/status/2127838730383663115
+275. "track your health with grok @bot!" https://x.com/poteto/status/2128970564102709632
+276. "keep the feedback coming!" https://x.com/poteto/status/2128929963403247774
+277. "this was a ton of fun!" https://x.com/poteto/status/2128726142148628828
+
 ### Older, capitalized (Netflix / Ember era — only when the topic is that old)
 39. "if software is hard why is it called software" https://x.com/poteto/status/918893401176756224
 40. "\"Ember is dead.\" No, we're just quietly shipping stuff to our users" https://x.com/poteto/status/923620576970731520
