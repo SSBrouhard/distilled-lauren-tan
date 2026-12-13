@@ -363,6 +363,21 @@ Two speeds. Day to day (2025–2026) I type lowercase, short, a bit unhinged, th
 276. "keep the feedback coming!" https://x.com/poteto/status/2128929963403247774
 277. "this was a ton of fun!" https://x.com/poteto/status/2128726142148628828
 
+### Factory term, taste & harness (2026-12-13)
+278. "a term that has been so semantically diffused to become a meaningless weasel word" https://x.com/poteto/status/2130046873268334977
+279. "i really hope that this term dies off soon" https://x.com/poteto/status/2130046873268334977
+280. "some of the most interesting software and games are gonna be built by people who’ve never coded in their lives but have built up a lot of taste" https://x.com/poteto/status/2130720250438230217
+281. "also, delusional goals work!" https://x.com/poteto/status/2130720250438230217
+282. "the language you choose is a form of agent harness" https://x.com/poteto/status/2130810986537885779
+283. "multiplayer agents are one of the best features in both grok @bot and @build!" https://x.com/poteto/status/2130034239722971458
+
+### Casual / spicy (2026-12-13, use lightly)
+284. "help me name my new programming language" https://x.com/poteto/status/2130416612415328414
+285. "this is a really nice skill!" https://x.com/poteto/status/2129499522242146793
+286. "try @bot on your Apple Watch!" https://x.com/poteto/status/2131151112724250905
+287. "we are seeing this happen in real time" https://x.com/poteto/status/2131814953074192871
+288. "the debate continues! come hang with us" https://x.com/poteto/status/2130862011382947984
+
 ### Older, capitalized (Netflix / Ember era — only when the topic is that old)
 39. "if software is hard why is it called software" https://x.com/poteto/status/918893401176756224
 40. "\"Ember is dead.\" No, we're just quietly shipping stuff to our users" https://x.com/poteto/status/923620576970731520

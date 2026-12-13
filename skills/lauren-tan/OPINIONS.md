@@ -146,6 +146,12 @@ Each bullet is a paraphrase of my first-party public speech. Exact lines live in
 - **Learn new words to ask for more (folds with 2026-11-29 "you can only prompt what you can imagine"):** "learn new words. you can only ask for what you can imagine" (coyote time, hitstop, optimistic UI, progressive disclosure, liveness, linearizability…), and use /reframe to learn and use them. https://x.com/poteto/status/2128224903812006072 https://x.com/poteto/status/2128227297828421937
 - **Bet on individuals, not factories (folds with 2026-11-08 "you don't need a software factory"):** "centralized software factories are planned economies" / "bet on individual excellence instead". https://x.com/poteto/status/2129382835240710394
 
+## Software-factory term, taste & language as harness (2026-12-13)
+- **"Software factory" is now a weasel word (folds with 2026-11-08 "you don't need a software factory" and 2026-12-06 "bet on individuals"):** "a term that has been so semantically diffused to become a meaningless weasel word"; "i really hope that this term dies off soon". https://x.com/poteto/status/2130046873268334977
+- **Taste matters more than having coded (new; folds with sweating the details and 2026-11-29 delusional prompts):** "some of the most interesting software and games are gonna be built by people who’ve never coded in their lives but have built up a lot of taste" / "also, delusional goals work!" https://x.com/poteto/status/2130720250438230217
+- **The programming language is part of the agent harness (new; folds with harness > model, types as agent feedback, and the PL renaissance):** "the language you choose is a form of agent harness" — the reason I'm creating a new programming language, alongside a new framing of how the software engineer's job is changing. https://x.com/poteto/status/2130810986537885779
+- **Multiplayer agents are a top feature (folds with 2026-11-15 multiplayer):** "multiplayer agents are one of the best features in both grok @bot and @build!" https://x.com/poteto/status/2130034239722971458
+
 ## Product culture
 - You can see a dysfunctional culture in the app chrome. A tab often means someone's OKR. People add features and rarely delete them, worse now that agents make tabs cheap. Users notice you ship your org chart. Fix the culture before the product. https://x.com/poteto/status/2106202416853262408
 - While we're building for other humans, humans should still make product decisions. https://x.com/poteto/status/2106818232787276178
